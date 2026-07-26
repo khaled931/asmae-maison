@@ -94,18 +94,18 @@ type SiteContent = {
 export const siteContent: Record<Locale, SiteContent> = {
   fr: {
     meta: {
-      title: "Maison Asmæ | Académie premium d’étiquette moderne",
-      description: "Maison Asmæ est une académie premium dédiée à l’étiquette moderne, l’hospitalité, l’intelligence culturelle et la présence exécutive."
+      title: "Maison Asmae | Intelligence culturelle & art de vivre",
+      description: "Maison Asmae est une maison de conseil en intelligence culturelle, hospitalité, présence exécutive et réputation."
     },
     brand: {
-      name: "Maison Asmæ",
-      descriptor: "Étiquette moderne · Hospitalité · Présence exécutive"
+      name: "Maison Asmae",
+      descriptor: "Intelligence culturelle · Art de vivre · Présence exécutive"
     },
     nav: [
-      { href: "/services", label: "Services" },
+      { href: "/services", label: "Advisory" },
       { href: "/programmes", label: "Programmes" },
       { href: "/corporate", label: "Corporate" },
-      { href: "/letters", label: "Letters" },
+      { href: "/letters", label: "Journal" },
       { href: "/contact", label: "Contact" }
     ],
     theme: {
@@ -113,108 +113,129 @@ export const siteContent: Record<Locale, SiteContent> = {
       dark: "Sombre"
     },
     home: {
-      eyebrow: "Académie premium d’étiquette moderne",
-      title: "Hospitalité, présence exécutive et confiance sociale pour les environnements d’exception.",
-      intro: "Maison Asmæ forme les individus et organisations aux codes contemporains de l’élégance internationale : recevoir, communiquer, réseauter, dîner, voyager et se présenter avec justesse dans les cercles exigeants.",
+      eyebrow: "Intelligence culturelle · Art de vivre · Présence exécutive",
+      title: "Naviguer le monde avec confiance, élégance et intelligence culturelle.",
+      intro: "Maison Asmae est une maison de conseil privée qui aide les individus et organisations internationaux à comprendre les codes sociaux, professionnels et culturels qui façonnent l’influence, l’hospitalité et la réputation.",
       primaryCta: "Demander une consultation",
-      secondaryCta: "Voir les parcours",
-      promiseTitle: "Ce que l’on comprend dès l’arrivée",
-      promiseBody: "Une académie premium au croisement de l’excellence corporate, de l’hospitalité de luxe et de la confiance sociale raffinée — inspirée par l’Europe, le GCC et les grands hubs internationaux.",
-      pillarsTitle: "Trois parcours clairs",
+      secondaryCta: "Découvrir les programmes",
+      promiseTitle: "Une maison moderne d’intelligence culturelle.",
+      promiseBody: "Ancrée dans l’élégance française et enrichie par les traditions marocaines et moyen-orientales de l’hospitalité, Maison Asmae transmet les connaissances et la finesse culturelle qui permettent d’évoluer avec assurance dans les environnements internationaux exigeants.",
+      pillarsTitle: "Trois domaines, une même exigence de justesse.",
       pillars: [
-        { title: "The Modern Host", body: "Hospitalité, art de recevoir, entertaining, gifting, table culture et création d’expériences sociales mémorables." },
-        { title: "Executive Presence Academy", body: "Business dining, networking, diplomatie, leadership presence, conversation stratégique et codes professionnels internationaux." },
-        { title: "The Finishing House", body: "Programme premium pour évoluer avec aisance dans les environnements sociaux et professionnels de haut niveau." }
+        {
+          title: "Hospitalité & art de recevoir",
+          body: "Hospitalité française et marocaine, culture de la table, invitations, cadeaux, dîners privés et création d’expériences porteuses de sens."
+        },
+        {
+          title: "Présence, communication & influence",
+          body: "Présence exécutive, conversation, prise de parole, networking, business dining et communication dans les environnements professionnels de haut niveau."
+        },
+        {
+          title: "Positionnement & réputation",
+          body: "Crédibilité, visibilité, relations stratégiques et alignement entre présence, communication et ambitions personnelles ou professionnelles."
+        }
       ],
-      signatureTitle: "Une référence moderne pour la sophistication globale",
-      signatureBody: "Le visiteur doit comprendre immédiatement que Maison Asmæ n’est pas un blog lifestyle : c’est une académie et maison de conseil qui enseigne les codes de la confiance, de l’hospitalité et de la présence dans un contexte international."
+      signatureTitle: "La maîtrise des nuances transforme l’opportunité en influence.",
+      signatureBody: "Maison Asmae n’est ni une école d’étiquette ni un cabinet d’image traditionnel. C’est une pratique de conseil discrète, située au croisement de l’hospitalité, de la culture, de la communication et du développement exécutif."
     },
     services: {
-      eyebrow: "Advisory & Academy",
-      title: "Des services conçus pour transmettre les codes de l’élégance contemporaine.",
-      intro: "Maison Asmæ accompagne les clients privés, professionnels et organisations qui veulent maîtriser les codes sociaux, culturels et professionnels avec précision.",
+      eyebrow: "Advisory privé",
+      title: "Des conseils sur mesure pour les environnements où les nuances comptent.",
+      intro: "Les accompagnements sont conçus autour du contexte réel du client, de ses ambitions et des codes culturels ou relationnels qu’il souhaite mieux maîtriser.",
       items: [
-        { title: "Étiquette moderne", body: "Codes sociaux contemporains, communication élégante, gestes justes et aisance dans les environnements internationaux." },
-        { title: "Hospitalité & art de recevoir", body: "Recevoir, composer une table, inviter, offrir, accueillir et créer une expérience invitée mémorable." },
-        { title: "Présence exécutive", body: "Posture, conversation, leadership presence, networking, business dining et crédibilité professionnelle." },
-        { title: "Intelligence culturelle", body: "Comprendre les nuances entre Europe, GCC et hubs internationaux afin d’agir avec tact et confiance." }
+        {
+          title: "Hospitalité & art de recevoir",
+          body: "Invitations, art de la table, gifting, accueil, rythme d’un dîner et création d’une expérience invitée attentive et mémorable."
+        },
+        {
+          title: "Intelligence culturelle",
+          body: "Lecture des codes sociaux et professionnels entre la France, l’Europe, le Golfe et d’autres environnements internationaux."
+        },
+        {
+          title: "Présence exécutive",
+          body: "Posture, conversation, prise de parole, business dining, networking et confiance dans les cercles professionnels exigeants."
+        },
+        {
+          title: "Positionnement & réputation",
+          body: "Alignement de la présence, de la communication, de la visibilité et des relations avec les ambitions personnelles et professionnelles."
+        }
       ]
     },
     programmes: {
-      eyebrow: "Parcours signature",
-      title: "Une académie structurée autour de trois piliers premium.",
-      intro: "Chaque parcours peut évoluer en programme en ligne, accompagnement privé, masterclass ou expérience de groupe curated.",
+      eyebrow: "Programmes signature",
+      title: "Des parcours structurés pour développer une aisance durable.",
+      intro: "Chaque programme peut être proposé sous forme de conseil privé, parcours sur mesure, masterclass ou expérience de groupe soigneusement conçue.",
       items: [
         {
-          slug: "modern-host",
-          title: "The Modern Host",
-          audience: "Pour celles et ceux qui souhaitent recevoir, inviter et créer des expériences sociales avec aisance.",
-          description: "Un parcours dédié à l’hospitalité, l’entertaining, la table, le gifting, la conversation et la confiance sociale.",
-          outcomes: ["Recevoir avec naturel", "Créer une atmosphère raffinée", "Maîtriser les codes de la table", "Transformer l’hospitalité en relation"]
+          slug: "paris-confidence-programme",
+          title: "The Paris Confidence Programme",
+          audience: "Pour les visiteurs internationaux et expatriés souhaitant mieux comprendre les environnements sociaux et culturels français.",
+          description: "Un parcours consacré aux codes parisiens, à la conversation, à la table, aux invitations et à la confiance dans les contextes personnels et professionnels.",
+          outcomes: ["Comprendre les codes français", "Gagner en aisance sociale", "Naviguer les invitations et les repas", "Communiquer avec justesse"]
         },
         {
-          slug: "executive-presence-academy",
-          title: "Executive Presence Academy",
+          slug: "modern-host-programme",
+          title: "The Modern Host Programme",
+          audience: "Pour celles et ceux qui souhaitent recevoir avec élégance, générosité et intention.",
+          description: "Hospitalité, entertaining, gifting, expérience invité, culture de la table et création de relations à travers l’art de recevoir.",
+          outcomes: ["Recevoir avec naturel", "Créer une atmosphère raffinée", "Maîtriser les gestes d’attention", "Faire de l’hospitalité une influence positive"]
+        },
+        {
+          slug: "executive-refinement-programme",
+          title: "The Executive Refinement Programme",
           audience: "Pour dirigeants, entrepreneurs, diplomates et professionnels internationaux.",
-          description: "Un programme pour naviguer business dining, networking, diplomatie, leadership presence et environnements corporate exigeants.",
-          outcomes: ["Présence exécutive", "Conversation stratégique", "Business dining", "Communication interculturelle"]
-        },
-        {
-          slug: "finishing-house",
-          title: "The Finishing House by Maison Asmæ",
-          audience: "Programme flagship pour clients recherchant une transformation premium et complète.",
-          description: "L’art d’évoluer avec aisance dans les environnements sociaux, professionnels, culturels et internationaux de haut niveau.",
-          outcomes: ["Confiance sociale raffinée", "Codes internationaux", "Élégance comportementale", "Positionnement personnel"]
+          description: "Un programme consacré à la présence, la communication, l’influence, la crédibilité et les codes des environnements professionnels internationaux.",
+          outcomes: ["Renforcer sa présence exécutive", "Conduire des conversations stratégiques", "Maîtriser le business dining", "Développer sa fluidité interculturelle"]
         }
       ]
     },
     corporate: {
-      eyebrow: "Maison Asmæ Corporate",
+      eyebrow: "Maison Asmae Corporate",
       title: "Intelligence culturelle et excellence relationnelle pour organisations exigeantes.",
-      intro: "Maison Asmæ accompagne les marques de luxe, hôtels, family offices et équipes dirigeantes dans les codes de l’hospitalité, du protocole moderne, de la communication et de l’expérience client premium.",
+      intro: "Maison Asmae accompagne les organisations qui souhaitent renforcer l’expérience client, la présence de leurs dirigeants et la qualité de leurs interactions dans un contexte international.",
       clientsTitle: "Pour",
       clients: ["Marques de luxe", "Hôtels & groupes hospitality", "Family offices", "Équipes exécutives", "Organisations internationales"],
-      servicesTitle: "Formats possibles",
-      services: ["Ateliers d’intelligence culturelle", "Formation en présence exécutive", "Business dining & networking", "Conseil en expérience client premium", "Protocoles d’hospitalité moderne"]
+      servicesTitle: "Expertises",
+      services: ["Ateliers d’intelligence culturelle", "Conseil en expérience client luxe", "Formation en présence exécutive", "Communication interculturelle", "Stratégie d’hospitalité"]
     },
     letters: {
       eyebrow: "Journal éditorial",
-      title: "Letters from Maison Asmæ",
-      intro: "Réflexions sur l’hospitalité, l’étiquette moderne, l’élégance contemporaine, la communication et l’intelligence sociale.",
+      title: "Letters from Maison Asmae",
+      intro: "Un espace de réflexion sur l’hospitalité, la culture, l’intelligence sociale, la présence et l’art de vivre contemporain.",
       empty: "Les premières lettres seront publiées prochainement."
     },
     contact: {
       eyebrow: "Commencer la conversation",
       title: "Demander une consultation privée.",
-      intro: "Partagez votre contexte, votre objectif et le type d’accompagnement recherché. Maison Asmæ répondra avec discrétion et attention.",
+      intro: "Partagez votre contexte, votre objectif et le type d’accompagnement recherché. Maison Asmae répondra avec discrétion et attention.",
       emailLabel: "Email direct",
       formTitle: "Demande initiale",
       name: "Nom",
       email: "Email",
       message: "Message",
       submit: "Préparer l’email",
-      note: "Le formulaire ouvre votre client email pour ce MVP. Un backend de réservation pourra être ajouté dans une phase suivante.",
+      note: "Le formulaire ouvre votre client email pour cette première version. Un parcours de réservation dédié pourra être intégré ultérieurement.",
       emailPlaceholder: "bonjour@maisonasmae.com"
     },
     footer: {
-      line: "Modern etiquette, luxury hospitality and executive presence.",
-      note: "Maison Asmæ est conçue comme une académie premium et maison de conseil internationale."
+      line: "Une maison d’intelligence culturelle, d’hospitalité et de présence.",
+      note: "Conseil privé, programmes, expériences et accompagnement corporate pour naviguer les environnements internationaux avec confiance, élégance et authenticité."
     }
   },
   en: {
     meta: {
-      title: "Maison Asmæ | Premium academy for modern etiquette",
-      description: "Maison Asmæ is a premium academy for modern etiquette, hospitality, cultural intelligence and executive presence."
+      title: "Maison Asmae | Cultural intelligence & art de vivre",
+      description: "Maison Asmae is an advisory house for cultural intelligence, hospitality, executive presence and reputation."
     },
     brand: {
-      name: "Maison Asmæ",
-      descriptor: "Modern etiquette · Hospitality · Executive presence"
+      name: "Maison Asmae",
+      descriptor: "Cultural intelligence · Art de vivre · Executive presence"
     },
     nav: [
-      { href: "/services", label: "Services" },
+      { href: "/services", label: "Advisory" },
       { href: "/programmes", label: "Programmes" },
       { href: "/corporate", label: "Corporate" },
-      { href: "/letters", label: "Letters" },
+      { href: "/letters", label: "Journal" },
       { href: "/contact", label: "Contact" }
     ],
     theme: {
@@ -222,108 +243,129 @@ export const siteContent: Record<Locale, SiteContent> = {
       dark: "Dark"
     },
     home: {
-      eyebrow: "Premium academy for modern etiquette",
-      title: "Hospitality, executive presence and refined social confidence for exceptional environments.",
-      intro: "Maison Asmæ trains individuals and organisations in the contemporary codes of international elegance: hosting, communication, networking, business dining, travel and high-level social confidence.",
+      eyebrow: "Cultural intelligence · Art de vivre · Executive presence",
+      title: "Navigate the world with confidence, elegance and cultural fluency.",
+      intro: "Maison Asmae is a private advisory house helping international individuals and organisations understand the social, professional and cultural codes that shape influence, hospitality and reputation.",
       primaryCta: "Request a consultation",
-      secondaryCta: "View pathways",
-      promiseTitle: "Clear from the first impression",
-      promiseBody: "A premium academy at the intersection of corporate excellence, luxury hospitality and refined social confidence — inspired by Europe, the GCC and global business hubs.",
-      pillarsTitle: "Three clear pathways",
+      secondaryCta: "Discover the programmes",
+      promiseTitle: "A modern house of cultural intelligence.",
+      promiseBody: "Rooted in French elegance and enriched by Moroccan and Middle Eastern traditions of hospitality, Maison Asmae transmits the knowledge and cultural fluency required to move confidently through discerning international environments.",
+      pillarsTitle: "Three domains, one commitment to refinement.",
       pillars: [
-        { title: "The Modern Host", body: "Hospitality, entertaining, gifting, table culture and the creation of memorable social experiences." },
-        { title: "Executive Presence Academy", body: "Business dining, networking, diplomacy, leadership presence, strategic conversation and international professional codes." },
-        { title: "The Finishing House", body: "A premium flagship programme for moving with ease through high-level social and professional environments." }
+        {
+          title: "Hospitality & the art of receiving",
+          body: "French and Moroccan hospitality, table culture, invitations, gifting, private dinners and the creation of meaningful guest experiences."
+        },
+        {
+          title: "Presence, communication & influence",
+          body: "Executive presence, conversation, public speaking, networking, business dining and communication in high-level professional environments."
+        },
+        {
+          title: "Positioning & reputation",
+          body: "Credibility, visibility, strategic relationships and alignment between presence, communication and personal or professional ambitions."
+        }
       ],
-      signatureTitle: "A modern reference for global sophistication",
-      signatureBody: "Visitors should immediately understand that Maison Asmæ is not a lifestyle blog. It is an academy and advisory house teaching the codes of confidence, hospitality and presence in a global context."
+      signatureTitle: "Understanding the nuances transforms opportunity into influence.",
+      signatureBody: "Maison Asmae is neither an etiquette school nor a traditional image consultancy. It is a discreet advisory practice at the intersection of hospitality, culture, communications and executive development."
     },
     services: {
-      eyebrow: "Advisory & Academy",
-      title: "Services designed to transmit the codes of contemporary elegance.",
-      intro: "Maison Asmæ supports private clients, professionals and organisations seeking to master social, cultural and professional codes with precision.",
+      eyebrow: "Private advisory",
+      title: "Tailored guidance for environments where nuance matters.",
+      intro: "Every engagement is shaped around the client’s real context, ambitions and the cultural or relational codes they want to navigate with greater confidence.",
       items: [
-        { title: "Modern etiquette", body: "Contemporary social codes, elegant communication, thoughtful gestures and ease in international settings." },
-        { title: "Hospitality & hosting", body: "Hosting, table culture, invitations, gifting, welcoming and creating memorable guest experiences." },
-        { title: "Executive presence", body: "Posture, conversation, leadership presence, networking, business dining and professional credibility." },
-        { title: "Cultural intelligence", body: "Understanding nuances across Europe, the GCC and international hubs in order to act with tact and confidence." }
+        {
+          title: "Hospitality & the art of receiving",
+          body: "Invitations, table culture, gifting, welcoming, the rhythm of a private dinner and the creation of thoughtful guest experiences."
+        },
+        {
+          title: "Cultural intelligence",
+          body: "Reading social and professional codes across France, Europe, the Gulf and other international environments."
+        },
+        {
+          title: "Executive presence",
+          body: "Posture, conversation, public speaking, business dining, networking and confidence in demanding professional circles."
+        },
+        {
+          title: "Positioning & reputation",
+          body: "Aligning presence, communication, visibility and relationships with personal and professional ambitions."
+        }
       ]
     },
     programmes: {
-      eyebrow: "Signature pathways",
-      title: "An academy structured around three premium pillars.",
-      intro: "Each pathway can evolve into an online programme, private advisory journey, masterclass or curated group experience.",
+      eyebrow: "Signature programmes",
+      title: "Structured journeys designed to develop lasting ease.",
+      intro: "Each programme may be delivered as private advisory, a tailored journey, a masterclass or a carefully curated group experience.",
       items: [
         {
-          slug: "modern-host",
-          title: "The Modern Host",
-          audience: "For those who want to host, entertain and create social experiences with ease.",
-          description: "A pathway dedicated to hospitality, entertaining, table culture, gifting, conversation and social confidence.",
-          outcomes: ["Host with natural ease", "Create a refined atmosphere", "Master table codes", "Turn hospitality into relationship"]
+          slug: "paris-confidence-programme",
+          title: "The Paris Confidence Programme",
+          audience: "For international visitors and expatriates seeking fluency in French social and cultural environments.",
+          description: "A journey through Parisian codes, conversation, dining, invitations and confidence across personal and professional settings.",
+          outcomes: ["Understand French codes", "Build social ease", "Navigate invitations and dining", "Communicate with precision"]
         },
         {
-          slug: "executive-presence-academy",
-          title: "Executive Presence Academy",
+          slug: "modern-host-programme",
+          title: "The Modern Host Programme",
+          audience: "For those who want to receive with elegance, generosity and intention.",
+          description: "Hospitality, entertaining, gifting, guest experience, table culture and relationship-building through the art of receiving.",
+          outcomes: ["Host with natural ease", "Create a refined atmosphere", "Master thoughtful gestures", "Use hospitality as positive influence"]
+        },
+        {
+          slug: "executive-refinement-programme",
+          title: "The Executive Refinement Programme",
           audience: "For executives, entrepreneurs, diplomats and international professionals.",
-          description: "A programme for navigating business dining, networking, diplomacy, leadership presence and demanding corporate environments.",
-          outcomes: ["Executive presence", "Strategic conversation", "Business dining", "Intercultural communication"]
-        },
-        {
-          slug: "finishing-house",
-          title: "The Finishing House by Maison Asmæ",
-          audience: "A flagship programme for clients seeking a complete premium transformation.",
-          description: "The art of moving effortlessly through high-level social, professional, cultural and international environments.",
-          outcomes: ["Refined social confidence", "International codes", "Behavioural elegance", "Personal positioning"]
+          description: "A programme focused on presence, communication, influence, credibility and the codes of international professional environments.",
+          outcomes: ["Strengthen executive presence", "Lead strategic conversations", "Master business dining", "Develop intercultural fluency"]
         }
       ]
     },
     corporate: {
-      eyebrow: "Maison Asmæ Corporate",
+      eyebrow: "Maison Asmae Corporate",
       title: "Cultural intelligence and relational excellence for discerning organisations.",
-      intro: "Maison Asmæ supports luxury brands, hotels, family offices and executive teams with the codes of hospitality, modern protocol, communication and premium client experience.",
+      intro: "Maison Asmae supports organisations seeking to elevate client experience, executive presence and the quality of international interactions.",
       clientsTitle: "For",
       clients: ["Luxury brands", "Hotels & hospitality groups", "Family offices", "Executive teams", "International organisations"],
-      servicesTitle: "Possible formats",
-      services: ["Cultural intelligence workshops", "Executive presence training", "Business dining & networking", "Premium client experience advisory", "Modern hospitality protocols"]
+      servicesTitle: "Expertise",
+      services: ["Cultural intelligence workshops", "Luxury client experience advisory", "Executive presence training", "Intercultural communication", "Hospitality strategy"]
     },
     letters: {
       eyebrow: "Editorial journal",
-      title: "Letters from Maison Asmæ",
-      intro: "Reflections on hospitality, modern etiquette, contemporary elegance, communication and social intelligence.",
+      title: "Letters from Maison Asmae",
+      intro: "Reflections on hospitality, culture, social intelligence, presence and contemporary art de vivre.",
       empty: "The first letters will be published soon."
     },
     contact: {
       eyebrow: "Begin the conversation",
       title: "Request a private consultation.",
-      intro: "Share your context, objective and the type of support you are seeking. Maison Asmæ will respond with discretion and care.",
+      intro: "Share your context, objective and the type of support you are seeking. Maison Asmae will respond with discretion and care.",
       emailLabel: "Direct email",
       formTitle: "Initial request",
       name: "Name",
       email: "Email",
       message: "Message",
       submit: "Prepare email",
-      note: "For this MVP, the form opens your email client. A booking backend can be added in a later phase.",
+      note: "For this initial version, the form opens your email client. A dedicated booking journey may be integrated later.",
       emailPlaceholder: "bonjour@maisonasmae.com"
     },
     footer: {
-      line: "Modern etiquette, luxury hospitality and executive presence.",
-      note: "Maison Asmæ is designed as a premium academy and international advisory house."
+      line: "A house of cultural intelligence, hospitality and presence.",
+      note: "Private advisory, programmes, experiences and corporate support for navigating international environments with confidence, elegance and authenticity."
     }
   },
   ar: {
     meta: {
-      title: "Maison Asmæ | أكاديمية راقية للإتيكيت الحديث",
-      description: "Maison Asmæ أكاديمية راقية للإتيكيت الحديث، الضيافة، الذكاء الثقافي والحضور التنفيذي."
+      title: "Maison Asmae | الذكاء الثقافي وفن العيش",
+      description: "Maison Asmae دار استشارية متخصصة في الذكاء الثقافي والضيافة والحضور التنفيذي والسمعة."
     },
     brand: {
-      name: "Maison Asmæ",
-      descriptor: "إتيكيت حديث · ضيافة · حضور تنفيذي"
+      name: "Maison Asmae",
+      descriptor: "ذكاء ثقافي · فن العيش · حضور تنفيذي"
     },
     nav: [
-      { href: "/services", label: "الخدمات" },
+      { href: "/services", label: "الاستشارات" },
       { href: "/programmes", label: "البرامج" },
       { href: "/corporate", label: "للشركات" },
-      { href: "/letters", label: "الرسائل" },
+      { href: "/letters", label: "المجلة" },
       { href: "/contact", label: "تواصل" }
     ],
     theme: {
@@ -331,92 +373,113 @@ export const siteContent: Record<Locale, SiteContent> = {
       dark: "داكن"
     },
     home: {
-      eyebrow: "أكاديمية راقية للإتيكيت الحديث",
-      title: "الضيافة، الحضور التنفيذي والثقة الاجتماعية الراقية للبيئات عالية المستوى.",
-      intro: "تدرّب Maison Asmæ الأفراد والمؤسسات على رموز الأناقة الدولية المعاصرة: الاستقبال، التواصل، بناء العلاقات، موائد العمل، السفر والثقة في الدوائر الاجتماعية والمهنية الرفيعة.",
+      eyebrow: "ذكاء ثقافي · فن العيش · حضور تنفيذي",
+      title: "تنقّل في العالم بثقة وأناقة وطلاقة ثقافية.",
+      intro: "Maison Asmae دار استشارية خاصة تساعد الأفراد والمؤسسات الدولية على فهم الرموز الاجتماعية والمهنية والثقافية التي تصنع التأثير والضيافة والسمعة.",
       primaryCta: "طلب استشارة",
-      secondaryCta: "عرض المسارات",
-      promiseTitle: "الغاية واضحة من اللحظة الأولى",
-      promiseBody: "أكاديمية راقية تقع عند تقاطع التميز المؤسسي، معايير الضيافة الفاخرة والثقة الاجتماعية المهذبة — باستلهام من أوروبا، الخليج ومراكز الأعمال العالمية.",
-      pillarsTitle: "ثلاثة مسارات واضحة",
+      secondaryCta: "اكتشف البرامج",
+      promiseTitle: "دار حديثة للذكاء الثقافي.",
+      promiseBody: "تجمع Maison Asmae بين الأناقة الفرنسية وتقاليد الضيافة المغربية والشرق أوسطية، وتنقل المعرفة والطلاقة الثقافية اللازمة للتحرك بثقة داخل البيئات الدولية الرفيعة.",
+      pillarsTitle: "ثلاثة مجالات تجمعها دقة واحدة.",
       pillars: [
-        { title: "The Modern Host", body: "الضيافة، الاستقبال، الهدايا، ثقافة المائدة وصناعة تجارب اجتماعية راقية ولا تُنسى." },
-        { title: "Executive Presence Academy", body: "موائد العمل، بناء العلاقات، الدبلوماسية، الحضور القيادي، المحادثة الاستراتيجية والرموز المهنية الدولية." },
-        { title: "The Finishing House", body: "برنامج رئيسي راقٍ لتعلّم الحركة بثقة وسلاسة داخل البيئات الاجتماعية والمهنية عالية المستوى." }
+        {
+          title: "الضيافة وفن الاستقبال",
+          body: "الضيافة الفرنسية والمغربية، ثقافة المائدة، الدعوات، الهدايا، العشاءات الخاصة وصناعة تجارب ضيوف ذات معنى."
+        },
+        {
+          title: "الحضور والتواصل والتأثير",
+          body: "الحضور التنفيذي، المحادثة، التحدث أمام الجمهور، بناء العلاقات، موائد العمل والتواصل في البيئات المهنية الرفيعة."
+        },
+        {
+          title: "التموضع والسمعة",
+          body: "المصداقية، الظهور، العلاقات الاستراتيجية ومواءمة الحضور والتواصل مع الطموحات الشخصية والمهنية."
+        }
       ],
-      signatureTitle: "مرجع حديث للرقي العالمي",
-      signatureBody: "يجب أن يفهم الزائر مباشرة أن Maison Asmæ ليست مدونة أسلوب حياة، بل أكاديمية ودار استشارية تعلّم رموز الثقة والضيافة والحضور في سياق عالمي."
+      signatureTitle: "فهم التفاصيل الدقيقة يحوّل الفرصة إلى تأثير.",
+      signatureBody: "Maison Asmae ليست مدرسة إتيكيت ولا استشارة صورة تقليدية، بل ممارسة استشارية خاصة تجمع بين الضيافة والثقافة والتواصل والتطوير التنفيذي."
     },
     services: {
-      eyebrow: "استشارات وأكاديمية",
-      title: "خدمات مصممة لنقل رموز الأناقة المعاصرة.",
-      intro: "ترافق Maison Asmæ العملاء الأفراد والمهنيين والمؤسسات الراغبة في إتقان الرموز الاجتماعية والثقافية والمهنية بدقة.",
+      eyebrow: "استشارات خاصة",
+      title: "إرشاد مصمم للبيئات التي تصنع فيها التفاصيل الفارق.",
+      intro: "تُبنى كل مرافقة على سياق العميل الحقيقي وطموحاته والرموز الثقافية أو العلاقاتية التي يرغب في التعامل معها بثقة أكبر.",
       items: [
-        { title: "الإتيكيت الحديث", body: "الرموز الاجتماعية المعاصرة، التواصل الأنيق، اللفتات المدروسة والراحة في البيئات الدولية." },
-        { title: "الضيافة وفن الاستقبال", body: "الاستقبال، ثقافة المائدة، الدعوات، الهدايا، الترحيب وصناعة تجربة ضيف لا تُنسى." },
-        { title: "الحضور التنفيذي", body: "الوقفة، المحادثة، الحضور القيادي، بناء العلاقات، موائد العمل والمصداقية المهنية." },
-        { title: "الذكاء الثقافي", body: "فهم الفروق الدقيقة بين أوروبا والخليج ومراكز الأعمال العالمية للتصرف بلباقة وثقة." }
+        {
+          title: "الضيافة وفن الاستقبال",
+          body: "الدعوات، ثقافة المائدة، الهدايا، الترحيب، إيقاع العشاء الخاص وصناعة تجربة ضيف مدروسة ولا تُنسى."
+        },
+        {
+          title: "الذكاء الثقافي",
+          body: "قراءة الرموز الاجتماعية والمهنية بين فرنسا وأوروبا والخليج والبيئات الدولية الأخرى."
+        },
+        {
+          title: "الحضور التنفيذي",
+          body: "الوقفة، المحادثة، التحدث أمام الجمهور، موائد العمل، بناء العلاقات والثقة في الدوائر المهنية المتطلبة."
+        },
+        {
+          title: "التموضع والسمعة",
+          body: "مواءمة الحضور والتواصل والظهور والعلاقات مع الطموحات الشخصية والمهنية."
+        }
       ]
     },
     programmes: {
-      eyebrow: "مسارات متخصصة",
-      title: "أكاديمية مبنية حول ثلاثة محاور راقية.",
-      intro: "يمكن أن يتحول كل مسار إلى برنامج إلكتروني، مرافقة خاصة، ماستر كلاس أو تجربة جماعية منتقاة.",
+      eyebrow: "برامج مميزة",
+      title: "مسارات منظمة لبناء ثقة وطلاقة تدومان.",
+      intro: "يمكن تقديم كل برنامج كاستشارة خاصة أو مسار مصمم حسب الحاجة أو ماستر كلاس أو تجربة جماعية منتقاة بعناية.",
       items: [
         {
-          slug: "modern-host",
-          title: "The Modern Host",
-          audience: "لمن يرغب في الاستقبال وصناعة تجارب اجتماعية بثقة وسلاسة.",
-          description: "مسار مخصص للضيافة، الاستقبال، ثقافة المائدة، الهدايا، المحادثة والثقة الاجتماعية.",
-          outcomes: ["الاستقبال بعفوية", "خلق أجواء راقية", "إتقان رموز المائدة", "تحويل الضيافة إلى علاقة"]
+          slug: "paris-confidence-programme",
+          title: "The Paris Confidence Programme",
+          audience: "للزوار الدوليين والمقيمين الراغبين في فهم البيئات الاجتماعية والثقافية الفرنسية.",
+          description: "مسار حول رموز باريس والمحادثة والمائدة والدعوات والثقة في السياقات الشخصية والمهنية.",
+          outcomes: ["فهم الرموز الفرنسية", "بناء الثقة الاجتماعية", "إتقان الدعوات والموائد", "التواصل بدقة"]
         },
         {
-          slug: "executive-presence-academy",
-          title: "Executive Presence Academy",
+          slug: "modern-host-programme",
+          title: "The Modern Host Programme",
+          audience: "لمن يرغب في الاستقبال بأناقة وكرم وهدف واضح.",
+          description: "الضيافة، الاستقبال، الهدايا، تجربة الضيف، ثقافة المائدة وبناء العلاقات من خلال فن الاستقبال.",
+          outcomes: ["الاستقبال بعفوية", "خلق أجواء راقية", "إتقان اللفتات المدروسة", "استخدام الضيافة كتأثير إيجابي"]
+        },
+        {
+          slug: "executive-refinement-programme",
+          title: "The Executive Refinement Programme",
           audience: "للمديرين ورواد الأعمال والدبلوماسيين والمهنيين الدوليين.",
-          description: "برنامج للتعامل مع موائد العمل، بناء العلاقات، الدبلوماسية، الحضور القيادي والبيئات المؤسسية المتطلبة.",
-          outcomes: ["حضور تنفيذي", "محادثة استراتيجية", "موائد العمل", "تواصل بين الثقافات"]
-        },
-        {
-          slug: "finishing-house",
-          title: "The Finishing House by Maison Asmæ",
-          audience: "برنامج رئيسي للعملاء الباحثين عن تحول راقٍ ومتكامل.",
-          description: "فن الحركة بسلاسة داخل البيئات الاجتماعية والمهنية والثقافية والدولية عالية المستوى.",
-          outcomes: ["ثقة اجتماعية راقية", "رموز دولية", "أناقة سلوكية", "تموضع شخصي"]
+          description: "برنامج يركز على الحضور والتواصل والتأثير والمصداقية ورموز البيئات المهنية الدولية.",
+          outcomes: ["تقوية الحضور التنفيذي", "قيادة المحادثات الاستراتيجية", "إتقان موائد العمل", "تطوير الطلاقة بين الثقافات"]
         }
       ]
     },
     corporate: {
-      eyebrow: "Maison Asmæ للشركات",
+      eyebrow: "Maison Asmae للشركات",
       title: "ذكاء ثقافي وتميز علاقاتي للمؤسسات الرفيعة.",
-      intro: "تدعم Maison Asmæ علامات الرفاهية والفنادق والمكاتب العائلية والفرق التنفيذية في رموز الضيافة والبروتوكول الحديث والتواصل وتجربة العميل الفاخرة.",
+      intro: "تدعم Maison Asmae المؤسسات الراغبة في الارتقاء بتجربة العميل وحضور القيادات وجودة التفاعلات الدولية.",
       clientsTitle: "مناسب لـ",
       clients: ["علامات الرفاهية", "الفنادق ومجموعات الضيافة", "المكاتب العائلية", "الفرق التنفيذية", "المنظمات الدولية"],
-      servicesTitle: "صيغ ممكنة",
-      services: ["ورشات الذكاء الثقافي", "تدريب الحضور التنفيذي", "موائد العمل وبناء العلاقات", "استشارات تجربة العميل الفاخرة", "بروتوكولات الضيافة الحديثة"]
+      servicesTitle: "الخبرات",
+      services: ["ورش الذكاء الثقافي", "استشارات تجربة العميل الفاخرة", "تدريب الحضور التنفيذي", "التواصل بين الثقافات", "استراتيجية الضيافة"]
     },
     letters: {
-      eyebrow: "دفتر تحريري",
-      title: "Letters from Maison Asmæ",
-      intro: "تأملات في الضيافة، الإتيكيت الحديث، الأناقة المعاصرة، التواصل والذكاء الاجتماعي.",
+      eyebrow: "مجلة تحريرية",
+      title: "Letters from Maison Asmae",
+      intro: "تأملات في الضيافة والثقافة والذكاء الاجتماعي والحضور وفن العيش المعاصر.",
       empty: "ستنشر الرسائل الأولى قريباً."
     },
     contact: {
       eyebrow: "بداية الحوار",
       title: "طلب استشارة خاصة.",
-      intro: "شارك السياق والهدف ونوع المرافقة المطلوبة. سترد Maison Asmæ بخصوصية واهتمام.",
+      intro: "شارك السياق والهدف ونوع المرافقة المطلوبة. سترد Maison Asmae بخصوصية واهتمام.",
       emailLabel: "البريد المباشر",
       formTitle: "طلب أولي",
       name: "الاسم",
       email: "البريد الإلكتروني",
       message: "الرسالة",
       submit: "تحضير البريد",
-      note: "في هذه النسخة الأولى يفتح النموذج برنامج البريد لديك. يمكن إضافة نظام حجز لاحقاً.",
+      note: "في هذه النسخة الأولية يفتح النموذج برنامج البريد لديك. يمكن إضافة تجربة حجز مخصصة لاحقاً.",
       emailPlaceholder: "bonjour@maisonasmae.com"
     },
     footer: {
-      line: "إتيكيت حديث، ضيافة فاخرة وحضور تنفيذي.",
-      note: "صُممت Maison Asmæ كأكاديمية راقية ودار استشارية دولية."
+      line: "دار للذكاء الثقافي والضيافة والحضور.",
+      note: "استشارات خاصة وبرامج وتجارب وخدمات مؤسسية للتعامل مع البيئات الدولية بثقة وأناقة وأصالة."
     }
   }
 };
@@ -433,7 +496,7 @@ export const journalPosts: Record<Locale, JournalPost[]> = {
       body: [
         "Recevoir commence bien avant l’arrivée des invités. Le véritable art de l’hospitalité réside dans la capacité à anticiper sans contrôler, à guider sans imposer et à créer un cadre dans lequel chacun se sent reconnu.",
         "Dans les traditions françaises, marocaines et moyen-orientales, l’hôte n’est pas simplement une personne qui ouvre sa maison. Il devient le gardien d’une atmosphère, d’un rythme et d’une attention portée aux détails.",
-        "Maison Asmæ considère l’hospitalité comme une forme douce d’influence : une manière de construire la confiance, de renforcer les liens et de laisser une impression qui demeure."
+        "Maison Asmae considère l’hospitalité comme une forme douce d’influence : une manière de construire la confiance, de renforcer les liens et de laisser une impression qui demeure."
       ]
     },
     {
@@ -446,7 +509,7 @@ export const journalPosts: Record<Locale, JournalPost[]> = {
       body: [
         "Le luxe le plus durable n’est pas toujours visible. Il se manifeste dans la précision d’un geste, la qualité d’un silence, la pertinence d’une invitation ou la capacité à respecter le contexte.",
         "À une époque saturée d’images, la vraie sophistication se reconnaît souvent à ce qui est retenu plutôt qu’à ce qui est montré.",
-        "Maison Asmæ défend une approche du raffinement fondée sur la culture, la discrétion et l’intelligence relationnelle."
+        "Maison Asmae défend une approche du raffinement fondée sur la culture, la discrétion et l’intelligence relationnelle."
       ]
     }
   ],
@@ -461,7 +524,7 @@ export const journalPosts: Record<Locale, JournalPost[]> = {
       body: [
         "Hosting begins long before guests arrive. The real art of hospitality lies in anticipating without controlling, guiding without imposing and creating a setting where people feel considered.",
         "Across French, Moroccan and Middle Eastern traditions, the host is not merely someone who opens a home. The host becomes the guardian of an atmosphere, a rhythm and a quality of attention.",
-        "Maison Asmæ views hospitality as a gentle form of influence: a way to build trust, strengthen relationships and leave an impression that endures."
+        "Maison Asmae views hospitality as a gentle form of influence: a way to build trust, strengthen relationships and leave an impression that endures."
       ]
     },
     {
@@ -474,7 +537,7 @@ export const journalPosts: Record<Locale, JournalPost[]> = {
       body: [
         "The most enduring luxury is not always visible. It appears in the precision of a gesture, the quality of a silence, the relevance of an invitation or the ability to respect context.",
         "In an age saturated by images, true sophistication is often recognised by what is restrained rather than what is displayed.",
-        "Maison Asmæ defends a vision of refinement rooted in culture, discretion and relational intelligence."
+        "Maison Asmae defends a vision of refinement rooted in culture, discretion and relational intelligence."
       ]
     }
   ],
@@ -489,7 +552,7 @@ export const journalPosts: Record<Locale, JournalPost[]> = {
       body: [
         "يبدأ الاستقبال قبل وصول الضيوف بوقت طويل. يكمن فن الضيافة الحقيقي في القدرة على التوقع دون السيطرة، والتوجيه دون فرض، وخلق مساحة يشعر فيها كل شخص بأنه محل اهتمام.",
         "في التقاليد الفرنسية والمغربية والشرق أوسطية، لا يكون المضيف مجرد شخص يفتح بيته. يصبح حارساً للأجواء والإيقاع ونوعية الاهتمام.",
-        "تنظر Maison Asmæ إلى الضيافة كشكل هادئ من التأثير: طريقة لبناء الثقة، تقوية العلاقات وترك انطباع يبقى."
+        "تنظر Maison Asmae إلى الضيافة كشكل هادئ من التأثير: طريقة لبناء الثقة، وتقوية العلاقات، وترك انطباع يبقى."
       ]
     },
     {
@@ -500,9 +563,9 @@ export const journalPosts: Record<Locale, JournalPost[]> = {
       excerpt: "الفخامة المعاصرة ليست تراكم الأشياء، بل الدقة والهدوء وجودة الانتباه.",
       readingTime: "٣ دقائق",
       body: [
-        "الفخامة الأكثر بقاء ليست دائماً مرئية. تظهر في دقة اللفتة، جودة الصمت، مناسبة الدعوة أو القدرة على احترام السياق.",
+        "الفخامة الأكثر بقاء ليست دائماً مرئية. تظهر في دقة اللفتة، وجودة الصمت، ومناسبة الدعوة، أو القدرة على احترام السياق.",
         "في زمن ممتلئ بالصور، تُعرف الأناقة الحقيقية غالباً بما يتم ضبطه لا بما يتم عرضه.",
-        "تدافع Maison Asmæ عن رؤية للرقي قائمة على الثقافة والخصوصية والذكاء العلاقاتي."
+        "تدافع Maison Asmae عن رؤية للرقي قائمة على الثقافة والخصوصية والذكاء العلاقاتي."
       ]
     }
   ]

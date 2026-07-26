@@ -3,9 +3,12 @@ import type { ReactNode } from "react";
 export function PageHero({ eyebrow, title, intro }: { eyebrow: string; title: string; intro: string }) {
   return (
     <section className="page-hero">
-      <p className="eyebrow">{eyebrow}</p>
-      <h1>{title}</h1>
-      <p>{intro}</p>
+      <div className="page-hero-inner">
+        <p className="eyebrow">{eyebrow}</p>
+        <h1>{title}</h1>
+        <p>{intro}</p>
+      </div>
+      <div className="page-hero-mark" aria-hidden="true">MA</div>
     </section>
   );
 }
